@@ -151,10 +151,11 @@ export class AppController {
 
 ## Resources
 
-- [NestJS Documentation](https://docs.nestjs.com): learn more about the framework.
-- [NestJS Devtools](https://devtools.nestjs.com): visualize your application graph in real time.
-- [npm package](https://www.npmjs.com/package/@alpha018/nestjs-unleash-client)
-- [Report an issue](https://github.com/Alpha018/nestjs-unleash-client/issues)
+Check out a few resources that may come in handy when working with NestJS:
+
+- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
+- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
+
 
 ## Stay in touch
 
@@ -163,7 +164,3 @@ export class AppController {
 ## License
 
 This project is [MIT licensed](LICENSE).
-
----
-
-*For YLP — with gratitude, and with scars that also teach.*
