@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/Alpha018/nestjs-unleash-client/compare/v1.0.2...v2.0.0) (2026-12-01)
+
+
+* feat!: support NestJS 12 ([57dad32](https://github.com/Alpha018/nestjs-unleash-client/commit/57dad32cc12937c273144ba88c206c04c65f7511))
+
+
+### BREAKING CHANGES
+
+* requires NestJS 12 and Node.js 22.12 or newer. NestJS 11 and Node.js 20 are dropped
+
 ## [1.0.2](https://github.com/Alpha018/nestjs-unleash-client/compare/v1.0.1...v1.0.2) (2025-11-28)
 
 
