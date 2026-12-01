@@ -58,6 +58,15 @@ jobs:
       - name: Update npm
         run: npm install -g npm@latest
 
+      # The first wiki page must exist before this step can push. Remove
+      # continue-on-error once the wiki has been initialized.
+      - name: Sync Wiki
+        uses: Andrew-Chen-Wang/github-wiki-action@v5
+        continue-on-error: true
+        with:
+          token: ${{ secrets.TOKEN_GITHUB }}
+          path: "docs/wiki"
+
       - name: install dependencies
         run: npm ci
 
