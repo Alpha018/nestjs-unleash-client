@@ -27,6 +27,7 @@
     "test:cov": "NODE_OPTIONS='--experimental-vm-modules' jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "NODE_OPTIONS='--experimental-vm-modules' jest --config ./test/jest-e2e.json",
+    "smoke": "node scripts/smoke-test.js",
     "prepare": "husky || exit 0"
   },
   "dependencies": {

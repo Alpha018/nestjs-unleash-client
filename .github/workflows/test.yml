@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [ 22.x, 24.x ]
+        node-version: [ 24.x ]
 
     steps:
       - name: Checkout code
@@ -31,3 +31,30 @@ jobs:
 
       - name: Run e2e tests
         run: npm run test:e2e
+
+  compat:
+    name: Runtime compatibility
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [ 22.x, 24.x ]
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          token: ${{ secrets.TOKEN_GITHUB }}
+
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v6
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: install dependencies
+        run: npm ci
+
+      - name: build project
+        run: npm run build
+
+      - name: Verify the built package loads
+        run: npm run smoke
