@@ -25,7 +25,7 @@
 - [Stay in touch](#stay-in-touch)
 - [License](#license)
 
-> **⚠️ Important:** Starting from this version, the minimum required Node.js version is **20**.
+> **⚠️ Important:** This version requires **NestJS 12** and Node.js **22.12** or newer. See the [upgrade guide](https://github.com/Alpha018/nestjs-unleash-client/wiki/Migrations) if you are coming from NestJS 11.
 
 ## Installation
 ```bash
